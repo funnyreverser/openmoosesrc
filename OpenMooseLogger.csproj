@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+  <PropertyGroup>
+    <AssemblyName>OpenMooseLogger</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <OutputType>WinExe</OutputType>
+    <UseWindowsForms>True</UseWindowsForms>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <PlatformTarget>x86</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>12.0</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <RootNamespace />
+    <StartupObject>Class13</StartupObject>
+  </PropertyGroup>
+  <ItemGroup>
+    <None Remove="HJTFuVsKr9lCPPPbs2.M1sR8x24cdq9WuWfWw" />
+    <EmbeddedResource Include="HJTFuVsKr9lCPPPbs2.M1sR8x24cdq9WuWfWw" LogicalName="HJTFuVsKr9lCPPPbs2.M1sR8x24cdq9WuWfWw" />
+  </ItemGroup>
+  <ItemGroup />
+</Project>

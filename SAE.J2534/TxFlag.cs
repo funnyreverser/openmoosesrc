@@ -1,0 +1,15 @@
+using System;
+
+namespace SAE.J2534;
+
+[Flags]
+public enum TxFlag
+{
+	NONE = 0,
+	SCI_TX_VOLTAGE = 0x800000,
+	SCI_MODE = 0x400000,
+	WAIT_P3_MIN_ONLY = 0x200,
+	CAN_29BIT_ID = 0x100,
+	ISO15765_ADDR_TYPE = 0x80,
+	ISO15765_FRAME_PAD = 0x40
+}

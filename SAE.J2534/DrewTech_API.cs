@@ -1,0 +1,16 @@
+using System;
+
+namespace SAE.J2534;
+
+[Flags]
+public enum DrewTech_API
+{
+	NONE = 0,
+	GETNEXTCARDAQ = 1,
+	GETPOINTER = 2,
+	READPCSETUP = 4,
+	WRITEIPSETUP = 8,
+	READIPSETUP = 0x10,
+	RECOVERFIRMWARE = 0x20,
+	LOADFIRMWARE = 0x40
+}
